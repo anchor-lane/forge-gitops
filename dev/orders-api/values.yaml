@@ -1,0 +1,12 @@
+# Helm values for orders-api in dev (service contract, "Helm chart values").
+# CI replaces image.tag with the git SHA of each build on main.
+image:
+  repository: ghcr.io/dev-forge-tiger/orders-api
+  tag: pending
+ingress:
+  host: orders-api.dev.forge.localtest.me
+oidc:
+  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  audience: orders-api
+database:
+  enabled: true
