@@ -6,4 +6,4 @@ name: product
 team: platform
 repoURL: https://github.com/dev-forge-tiger/products-api.git
 chartPath: charts/product
-targetRevision: 64bda68ff249558f10a23711edfa4ff4f2ac86a1
+targetRevision: 181fd79aaa47031313f3bdbe3ee2ea79498887bd
