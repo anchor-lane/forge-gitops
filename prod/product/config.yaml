@@ -1,0 +1,9 @@
+# Read by the "services" ApplicationSet in the platform (ADR 0007): this folder becomes the
+# Argo CD Application product-prod in namespace platform-prod.
+# Created from dev/product/config.yaml by reusable-promote.yml (ADR 0012).
+# targetRevision is pinned to the promoted commit: each promotion PR moves it with image.tag.
+name: product
+team: platform
+repoURL: https://github.com/dev-forge-tiger/products-api.git
+chartPath: charts/product
+targetRevision: 64bda68ff249558f10a23711edfa4ff4f2ac86a1

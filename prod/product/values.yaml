@@ -1,0 +1,16 @@
+# Helm values for product in prod (service contract, "Helm chart values").
+# Created from dev/product/values.yaml by reusable-promote.yml; each promotion PR
+# sets image.tag to a signed image that ran in dev. Prod-only settings (for example the
+# rollout: canary block) belong here and are kept by later promotions.
+image:
+  repository: ghcr.io/dev-forge-tiger/product
+  tag: 64bda68ff249558f10a23711edfa4ff4f2ac86a1
+ingress:
+  host: product.prod.forge.localtest.me
+oidc:
+  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  audience: product
+database:
+  enabled: true
+rollout:
+  pause: 5m
