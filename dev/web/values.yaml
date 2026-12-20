@@ -1,0 +1,15 @@
+# Helm values for web in dev (service contract, "Helm chart values").
+# CI replaces image.tag with the git SHA of each build on main.
+image:
+  repository: ghcr.io/dev-forge-tiger/web
+  tag: 2b08d7b0fd6d4c28be66342354d5ad8a7ade9e37
+ingress:
+  host: web.dev.forge.localtest.me
+oidc:
+  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  audience: web
+  clientId: web
+database:
+  enabled: false
+api:
+  baseUrl: https://orders-api.dev.forge.localtest.me
