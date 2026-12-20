@@ -1,0 +1,12 @@
+# Helm values for inventory-api in dev (service contract, "Helm chart values").
+# CI replaces image.tag with the git SHA of each build on main.
+image:
+  repository: ghcr.io/dev-forge-tiger/inventory-api
+  tag: pending
+ingress:
+  host: inventory-api.dev.forge.localtest.me
+oidc:
+  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  audience: inventory-api
+database:
+  enabled: true
