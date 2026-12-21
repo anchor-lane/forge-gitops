@@ -1,0 +1,10 @@
+image:
+  repository: ghcr.io/dev-forge-tiger/baseline-api
+  tag: 4204ecffe0ee42c973c8653cf1f830978e887805
+ingress:
+  host: baseline-api.dev.forge.localtest.me
+oidc:
+  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  audience: baseline-api
+database:
+  enabled: true
