@@ -1,0 +1,5 @@
+name: baseline-api
+team: team-orders
+repoURL: https://github.com/dev-forge-tiger/baseline-api.git
+chartPath: charts/baseline-api
+targetRevision: main
