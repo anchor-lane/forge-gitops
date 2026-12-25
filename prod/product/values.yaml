@@ -3,8 +3,8 @@
 # sets image.tag to a signed image that ran in dev. Prod-only settings (for example the
 # rollout: canary block) belong here and are kept by later promotions.
 image:
-  repository: ghcr.io/dev-forge-tiger/product
-  tag: 181fd79aaa47031313f3bdbe3ee2ea79498887bd
+  repository: ghcr.io/anchor-lane/product
+  tag: f4bde085474c97acd6a094bb3787f2d5abd1982c
 ingress:
   host: product.prod.forge.localtest.me
 oidc:
