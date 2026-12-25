@@ -1,4 +1,4 @@
-# forge-gitops
+# gitops
 
 What Argo CD deploys for services created from [Anchorlane](https://github.com/anchor-lane/anchorlane)
 golden-path templates ([ADR 0007](https://github.com/anchor-lane/anchorlane/blob/main/docs/adr/0007-service-delivery-gitops-repo.md)).
