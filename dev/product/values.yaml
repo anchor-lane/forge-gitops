@@ -2,7 +2,7 @@
 # CI replaces image.tag with the git SHA of each build on main.
 image:
   repository: ghcr.io/dev-forge-tiger/product
-  tag: 95f536f5d4e9249a842def31c05acec014d167a5
+  tag: 6ef640a53e751734da242cc29e102364707ec61f
 ingress:
   host: product.dev.forge.localtest.me
 oidc:
