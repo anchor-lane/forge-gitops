@@ -1,0 +1,8 @@
+# Read by the "services" ApplicationSet in the platform (ADR 0007): this folder becomes the
+# Argo CD Application payments-api-dev in namespace platform-dev.
+# Written by forge:gitops:add-app.
+name: payments-api
+team: platform
+repoURL: https://github.com/dev-forge-tiger/payments-api.git
+chartPath: charts/payments-api
+targetRevision: main
