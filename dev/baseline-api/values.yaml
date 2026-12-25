@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/anchor-lane/baseline-api
-  tag: 4204ecffe0ee42c973c8653cf1f830978e887805
+  tag: 46472030f455257ca076df6c637d801893470e04
 ingress:
   host: baseline-api.dev.forge.localtest.me
 oidc:
