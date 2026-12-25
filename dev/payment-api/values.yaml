@@ -2,7 +2,7 @@
 # CI replaces image.tag with the git SHA of each build on main.
 image:
   repository: ghcr.io/anchor-lane/payment-api
-  tag: 26c74e9691e31568f5f196428251658a0b06a0ec
+  tag: 17525b28857dcd4af0d257ee4a21ee47633f99e6
 ingress:
   host: payment-api.dev.forge.localtest.me
 oidc:
