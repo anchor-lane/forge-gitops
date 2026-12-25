@@ -2,7 +2,7 @@
 # CI replaces image.tag with the git SHA of each build on main.
 image:
   repository: ghcr.io/dev-forge-tiger/demo-api
-  tag: pending
+  tag: e2e5072cd548c9f8dafb675f39562bf2c5589573
 ingress:
   host: demo-api.dev.forge.localtest.me
 oidc:
