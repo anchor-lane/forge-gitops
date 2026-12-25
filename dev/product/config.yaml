@@ -3,6 +3,6 @@
 # Written by forge:gitops:add-app.
 name: product
 team: platform
-repoURL: https://github.com/dev-forge-tiger/products-api.git
+repoURL: https://github.com/anchor-lane/products-api.git
 chartPath: charts/product
 targetRevision: main

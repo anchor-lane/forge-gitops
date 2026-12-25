@@ -4,6 +4,6 @@
 # targetRevision is pinned to the promoted commit: each promotion PR moves it with image.tag.
 name: product
 team: platform
-repoURL: https://github.com/dev-forge-tiger/products-api.git
+repoURL: https://github.com/anchor-lane/products-api.git
 chartPath: charts/product
 targetRevision: 181fd79aaa47031313f3bdbe3ee2ea79498887bd

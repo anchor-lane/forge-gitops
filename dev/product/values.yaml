@@ -1,7 +1,7 @@
 # Helm values for product in dev (service contract, "Helm chart values").
 # CI replaces image.tag with the git SHA of each build on main.
 image:
-  repository: ghcr.io/dev-forge-tiger/product
+  repository: ghcr.io/anchor-lane/product
   tag: d1fbffca0707f58b0ed6187b19c390efc531a15b
 ingress:
   host: product.dev.forge.localtest.me

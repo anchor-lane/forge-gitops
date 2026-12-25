@@ -3,6 +3,6 @@
 # Written by forge:gitops:add-app.
 name: payment-api
 team: platform
-repoURL: https://github.com/dev-forge-tiger/payment-api.git
+repoURL: https://github.com/anchor-lane/payment-api.git
 chartPath: charts/payment-api
 targetRevision: main

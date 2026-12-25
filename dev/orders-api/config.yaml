@@ -3,6 +3,6 @@
 # Written by forge:gitops:add-app.
 name: orders-api
 team: platform
-repoURL: https://github.com/dev-forge-tiger/orders-api.git
+repoURL: https://github.com/anchor-lane/orders-api.git
 chartPath: charts/orders-api
 targetRevision: main
