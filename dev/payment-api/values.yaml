@@ -1,7 +1,7 @@
 # Helm values for payment-api in dev (service contract, "Helm chart values").
 # CI replaces image.tag with the git SHA of each build on main.
 image:
-  repository: ghcr.io/dev-forge-tiger/payment-api
+  repository: ghcr.io/anchor-lane/payment-api
   tag: 26c74e9691e31568f5f196428251658a0b06a0ec
 ingress:
   host: payment-api.dev.forge.localtest.me

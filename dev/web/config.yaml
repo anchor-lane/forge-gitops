@@ -3,6 +3,6 @@
 # Written by forge:gitops:add-app.
 name: web
 team: platform
-repoURL: https://github.com/dev-forge-tiger/web.git
+repoURL: https://github.com/anchor-lane/web.git
 chartPath: charts/web
 targetRevision: main

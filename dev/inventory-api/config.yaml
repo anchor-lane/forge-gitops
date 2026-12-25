@@ -3,6 +3,6 @@
 # Written by forge:gitops:add-app.
 name: inventory-api
 team: platform
-repoURL: https://github.com/dev-forge-tiger/inventory-api.git
+repoURL: https://github.com/anchor-lane/inventory-api.git
 chartPath: charts/inventory-api
 targetRevision: main

@@ -1,7 +1,7 @@
 # forge-gitops
 
-What Argo CD deploys for services created from [Forge](https://github.com/MohitSG96/forge)
-golden-path templates ([ADR 0007](https://github.com/MohitSG96/forge/blob/main/docs/adr/0007-service-delivery-gitops-repo.md)).
+What Argo CD deploys for services created from [Anchorlane](https://github.com/anchor-lane/anchorlane)
+golden-path templates ([ADR 0007](https://github.com/anchor-lane/anchorlane/blob/main/docs/adr/0007-service-delivery-gitops-repo.md)).
 
 ```
 <env>/<name>/config.yaml   # name, team, repoURL, chartPath, targetRevision

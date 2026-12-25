@@ -1,7 +1,7 @@
 # Helm values for orders-api in dev (service contract, "Helm chart values").
 # CI replaces image.tag with the git SHA of each build on main.
 image:
-  repository: ghcr.io/dev-forge-tiger/orders-api
+  repository: ghcr.io/anchor-lane/orders-api
   tag: 80b8edea13ce6fccbe711921e6743949b0702394
 ingress:
   host: orders-api.dev.forge.localtest.me
