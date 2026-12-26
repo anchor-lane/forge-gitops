@@ -2,7 +2,7 @@
 # CI replaces image.tag with the git SHA of each build on main.
 image:
   repository: ghcr.io/anchor-lane/inventory-api
-  tag: 4208dc50296d3fbd8b5aef824bf76db1db49a4f9
+  tag: 4684df5e389b1f4bb838dd54fbe3f5dbe559fd76
 ingress:
   host: inventory-api.dev.anchor.localtest.me
 oidc:
