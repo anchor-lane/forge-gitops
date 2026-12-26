@@ -1,8 +1,0 @@
-# Read by the "services" ApplicationSet in the platform (ADR 0007): this folder becomes the
-# Argo CD Application payment-api-dev in namespace platform-dev.
-# Written by anchor:gitops:add-app.
-name: payment-api
-team: platform
-repoURL: https://github.com/anchor-lane/payment-api.git
-chartPath: charts/payment-api
-targetRevision: main
