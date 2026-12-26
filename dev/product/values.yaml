@@ -2,7 +2,7 @@
 # CI replaces image.tag with the git SHA of each build on main.
 image:
   repository: ghcr.io/anchor-lane/product
-  tag: f4bde085474c97acd6a094bb3787f2d5abd1982c
+  tag: 1a8e960bb355d0a88de7a0fab9997348cb9aaf54
 ingress:
   host: product.dev.anchor.localtest.me
 oidc:
