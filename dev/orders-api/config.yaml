@@ -1,6 +1,6 @@
 # Read by the "services" ApplicationSet in the platform (ADR 0007): this folder becomes the
 # Argo CD Application orders-api-dev in namespace platform-dev.
-# Written by forge:gitops:add-app.
+# Written by anchor:gitops:add-app.
 name: orders-api
 team: platform
 repoURL: https://github.com/anchor-lane/orders-api.git

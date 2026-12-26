@@ -4,12 +4,12 @@ image:
   repository: ghcr.io/anchor-lane/web
   tag: 52ab283514cc57c97d18667fb692ac55977234d1
 ingress:
-  host: web.dev.forge.localtest.me
+  host: web.dev.anchor.localtest.me
 oidc:
-  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  issuerUrl: https://keycloak.anchor.localtest.me/realms/anchor
   audience: web
   clientId: web
 database:
   enabled: false
 api:
-  baseUrl: https://orders-api.dev.forge.localtest.me
+  baseUrl: https://orders-api.dev.anchor.localtest.me

@@ -6,9 +6,9 @@ image:
   repository: ghcr.io/anchor-lane/product
   tag: f4bde085474c97acd6a094bb3787f2d5abd1982c
 ingress:
-  host: product.prod.forge.localtest.me
+  host: product.prod.anchor.localtest.me
 oidc:
-  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  issuerUrl: https://keycloak.anchor.localtest.me/realms/anchor
   audience: product
 database:
   enabled: true

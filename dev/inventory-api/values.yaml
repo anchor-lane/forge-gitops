@@ -4,9 +4,9 @@ image:
   repository: ghcr.io/anchor-lane/inventory-api
   tag: 4208dc50296d3fbd8b5aef824bf76db1db49a4f9
 ingress:
-  host: inventory-api.dev.forge.localtest.me
+  host: inventory-api.dev.anchor.localtest.me
 oidc:
-  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  issuerUrl: https://keycloak.anchor.localtest.me/realms/anchor
   audience: inventory-api
 database:
   enabled: true
