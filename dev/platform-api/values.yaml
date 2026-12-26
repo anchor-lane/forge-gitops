@@ -2,7 +2,7 @@
 # CI replaces image.tag with the git SHA of each build on main.
 image:
   repository: ghcr.io/anchor-lane/platform-api
-  tag: pending
+  tag: 020da8e65be9a8fd86ebcb8fb6278a16474dfa35
 ingress:
   host: platform-api.dev.anchor.localtest.me
 oidc:
