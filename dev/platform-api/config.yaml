@@ -1,0 +1,8 @@
+# Read by the "services" ApplicationSet in the platform (ADR 0007): this folder becomes the
+# Argo CD Application platform-api-dev in namespace platform-dev.
+# Written by anchor:gitops:add-app.
+name: platform-api
+team: platform
+repoURL: https://github.com/anchor-lane/platform-api.git
+chartPath: charts/platform-api
+targetRevision: main
