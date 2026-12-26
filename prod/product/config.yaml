@@ -6,4 +6,4 @@ name: product
 team: platform
 repoURL: https://github.com/anchor-lane/products-api.git
 chartPath: charts/product
-targetRevision: f4bde085474c97acd6a094bb3787f2d5abd1982c
+targetRevision: 1a8e960bb355d0a88de7a0fab9997348cb9aaf54
